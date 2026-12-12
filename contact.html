@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | SHIBANI ELECTRICALS - Bidhannagar, Durgapur</title>
+  <title>Contact Us | SHIBANI ELECTRICALS - Since 2005</title>
   <style>
     :root {
       --primary: #0f172a;
-      --secondary: #1e3a8a;
+      --brand-blue: #0047ab;
       --accent: #f59e0b;
       --bg-light: #f8fafc;
       --text-dark: #0f172a;
@@ -21,28 +21,57 @@
       background-color: var(--bg-light);
       color: var(--text-dark);
       line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(45px) scale(0.97);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0) scale(1);
     }
     nav {
       position: sticky;
       top: 0;
       z-index: 1000;
       background: rgba(15, 23, 42, 0.97);
-      border-bottom: 2px solid var(--accent);
-      padding: 14px 24px;
+      border-bottom: 3px solid var(--accent);
+      padding: 10px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
     }
-    .nav-logo {
-      color: #ffffff;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: 1px;
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
       text-decoration: none;
     }
-    .nav-logo span { color: var(--accent); }
+    .nav-brand img {
+      height: 44px;
+      width: auto;
+      border-radius: 6px;
+      background: #9ca3af;
+      padding: 2px;
+    }
+    .nav-brand-text {
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      line-height: 1.1;
+    }
+    .nav-brand-text span {
+      display: block;
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 1.2px;
+    }
     .nav-links {
       display: flex;
       gap: 18px;
@@ -64,13 +93,13 @@
       font-weight: 700 !important;
     }
     .page-header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #0047ab 100%);
       color: #ffffff;
       text-align: center;
       padding: 55px 20px;
     }
     .page-header h1 { margin: 0 0 10px; font-size: 36px; }
-    .page-header p { margin: 0 auto; max-width: 620px; color: #cbd5e1; font-size: 16px; }
+    .page-header p { margin: 0 auto; max-width: 620px; color: #e2e8f0; font-size: 16px; }
     .section {
       max-width: 1060px;
       margin: 0 auto;
@@ -105,7 +134,7 @@
       font-size: 14px;
     }
     .btn-call {
-      background: #1e3a8a;
+      background: var(--brand-blue);
       color: #ffffff;
       padding: 11px 18px;
       border-radius: 8px;
@@ -147,7 +176,13 @@
 <body>
 
   <nav>
-    <a href="index.html" class="nav-logo">⚡ SHIBANI <span>ELECTRICALS</span></a>
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="Shibani Logo" onerror="this.style.display='none'">
+      <div class="nav-brand-text">
+        SHIBANI ELECTRICALS
+        <span>YOUR TRUST OUR PRIDE • SINCE 2005</span>
+      </div>
+    </a>
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="products.html">Products</a>
@@ -158,12 +193,12 @@
   </nav>
 
   <header class="page-header">
-    <h1>Contact & Store Location</h1>
-    <p>Visit our counter in Bidhannagar, Durgapur or send your requirement directly on WhatsApp.</p>
+    <h1 class="reveal">Contact & Store Location</h1>
+    <p class="reveal">Visit our counter in Bidhannagar, Durgapur or send your requirement directly on WhatsApp.</p>
   </header>
 
   <section class="section">
-    <div class="contact-grid">
+    <div class="contact-grid reveal">
       <div class="contact-info">
         <h2>Store Details</h2>
         <div class="contact-item">
@@ -198,12 +233,25 @@
   </section>
 
   <footer>
-    <strong>SHIBANI ELECTRICALS</strong><br>
+    <strong>SHIBANI ELECTRICALS</strong> • <em>Your Trust Our Pride (Since 2005)</em><br>
     GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur, Paschim Bardhaman, West Bengal - 713212<br>
     Call / WhatsApp: +91 97342 07706
   </footer>
 
   <script>
+    function revealOnScroll() {
+      var reveals = document.querySelectorAll('.reveal');
+      for (var i = 0; i < reveals.length; i++) {
+        var windowHeight = window.innerHeight;
+        var elementTop = reveals[i].getBoundingClientRect().top;
+        if (elementTop < windowHeight - 60) {
+          reveals[i].classList.add('active');
+        }
+      }
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+
     function sendWhatsApp(e) {
       e.preventDefault();
       var name = document.getElementById('custName').value;
