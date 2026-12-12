@@ -25,25 +25,20 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
-
-    /* SCROLL POP-UP ANIMATION */
     .reveal {
       opacity: 0;
-      transform: translateY(45px) scale(0.97);
-      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translateY(35px);
+      transition: opacity 0.65s ease-out, transform 0.65s ease-out;
     }
     .reveal.active {
       opacity: 1;
-      transform: translateY(0) scale(1);
+      transform: translateY(0);
     }
-
-    /* NAVBAR */
     nav {
       position: sticky;
       top: 0;
       z-index: 1000;
       background: rgba(15, 23, 42, 0.97);
-      backdrop-filter: blur(8px);
       border-bottom: 3px solid var(--accent);
       padding: 10px 24px;
       display: flex;
@@ -90,7 +85,6 @@
       text-decoration: none;
       font-size: 14px;
       font-weight: 600;
-      transition: color 0.2s;
     }
     .nav-links a:hover, .nav-links a.active { color: var(--accent); }
     .nav-cta {
@@ -100,8 +94,6 @@
       border-radius: 6px;
       font-weight: 700 !important;
     }
-
-    /* HERO SECTION */
     .hero {
       background: radial-gradient(circle at top right, #0047ab 0%, #1e3a8a 45%, #0f172a 95%);
       color: #ffffff;
@@ -174,8 +166,6 @@
       font-weight: 700;
       font-size: 15px;
     }
-
-    /* BRANDS RIBBON */
     .brands-ribbon {
       background: #ffffff;
       padding: 22px;
@@ -205,8 +195,6 @@
       font-weight: 700;
       font-size: 14px;
     }
-
-    /* SECTIONS */
     .section {
       max-width: 1120px;
       margin: 0 auto;
@@ -270,7 +258,6 @@
     }
     .cta-banner h2 { margin: 0 0 10px; font-size: 28px; }
     .cta-banner p { margin: 0 0 22px; color: #e2e8f0; }
-
     .float-wa {
       position: fixed;
       bottom: 22px;
@@ -291,8 +278,10 @@
       text-align: center;
       padding: 35px 20px;
       font-size: 14px;
+      line-height: 1.8;
     }
     footer strong { color: #ffffff; font-size: 17px; }
+    footer a { color: #cbd5e1; text-decoration: none; }
     @media (max-width: 600px) { .hero h1 { font-size: 29px; } }
   </style>
 </head>
@@ -311,19 +300,19 @@
       <a href="products.html">Products</a>
       <a href="about.html">About Us</a>
       <a href="contact.html">Contact</a>
-      <a href="tel:+919734207706" class="nav-cta">📞 Call Now</a>
+      <a href="tel:+916295503382" class="nav-cta">📞 Call Now</a>
     </div>
   </nav>
 
   <section class="hero">
-    <div class="hero-logo-box reveal">
+    <div class="hero-logo-box reveal active">
       <img src="logo.png" alt="SHIBANI - Your Trust Our Pride Since 2005" onerror="this.parentElement.style.display='none'">
     </div><br>
-    <div class="hero-badge reveal">⚡ SERVING DURGAPUR SINCE 2005 • YOUR TRUST OUR PRIDE</div>
-    <h1 class="reveal">Powering Homes & Industries with <span>Trusted Brands</span></h1>
-    <p class="reveal">Welcome to Shibani Electricals in Bidhannagar, Durgapur—your dependable destination for genuine wires, armoured cables, modular switches, switchgear, LED lighting, and electrical appliances.</p>
-    <div class="hero-buttons reveal">
-      <a class="btn-primary" href="https://wa.me." target="_blank">💬 Get Instant Quote on WhatsApp</a>
+    <div class="hero-badge reveal active">⚡ SERVING DURGAPUR SINCE 2005 • YOUR TRUST OUR PRIDE</div>
+    <h1 class="reveal active">Powering Homes & Industries with <span>Trusted Brands</span></h1>
+    <p class="reveal active">Welcome to Shibani Electricals in Bidhannagar, Durgapur—your dependable destination for genuine wires, armoured cables, modular switches, switchgear, LED lighting, and electrical appliances.</p>
+    <div class="hero-buttons reveal active">
+      <a class="btn-primary" href="https://wa.me." target="_blank">💬 WhatsApp: 97342 07705</a>
       <a class="btn-secondary" href="products.html">Browse Full Catalogue →</a>
     </div>
   </section>
@@ -357,3 +346,7 @@
       <div class="highlight-card reveal">
         <div class="highlight-icon">⚡</div>
         <h3>Switches & Industrial Switchgear</h3>
+        <p>Designer modular switches, sockets, MCBs, RCCBs, MCCBs, contactors, relays, and distribution boards.</p>
+        <a href="products.html" class="text-link">View Switchgear →</a>
+      </div>
+
