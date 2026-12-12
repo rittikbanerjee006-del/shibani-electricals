@@ -5,85 +5,148 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact Us | SHIBANI ELECTRICALS - Since 2005</title>
 <style>
-*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#f8fafc;color:#0f172a;line-height:1.6}
+*{box-sizing:border-box}body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#fff;color:#1e293b;line-height:1.6}
 @keyframes pop{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
-.pop{animation:pop .6s ease-out both}
-nav{position:sticky;top:0;z-index:99;background:#0f172a;border-bottom:3px solid #f59e0b;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:800;font-size:18px}
-.brand img{height:40px;border-radius:6px;background:#9ca3af;padding:2px}
-.brand span{display:block;font-size:10px;color:#f59e0b}
-.links{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
-.links a{color:#cbd5e1;text-decoration:none;font-size:14px;font-weight:600}
-.links a.act,.links a:hover{color:#f59e0b}
-.cta{background:#f59e0b;color:#0f172a!important;padding:7px 14px;border-radius:6px;font-weight:700!important}
-.head{background:linear-gradient(135deg,#0f172a,#0047ab);color:#fff;text-align:center;padding:48px 20px}
-.head h1{margin:0 0 8px;font-size:32px}.head p{margin:0;color:#e2e8f0}
-.sec{max-width:1020px;margin:0 auto;padding:45px 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px;background:#fff;padding:30px;border-radius:14px;border:1px solid #e2e8f0;box-shadow:0 6px 20px rgba(0,0,0,.06)}
-.item{margin-bottom:14px;font-size:15px;color:#475569}.item strong{display:block;color:#0f172a}
-.item a{color:#0047ab;text-decoration:none;font-weight:600}
-.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.b-wa{background:#16a34a;color:#fff;padding:10px 16px;border-radius:8px;border:none;font-weight:700;cursor:pointer;font-size:14px}
-.b-call{background:#0047ab;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
-.b-mail{background:#334155;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
-form input,form textarea{width:100%;padding:11px;margin-bottom:12px;border:1px solid #cbd5e1;border-radius:8px;font-family:inherit;font-size:14px}
-form button{width:100%;background:#16a34a;color:#fff;border:none;padding:13px;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer}
-footer{background:#090d16;color:#94a3b8;text-align:center;padding:28px 15px;font-size:13px;line-height:1.8}
-footer a{color:#cbd5e1;text-decoration:none}
+.pop{animation:pop .6s ease-out both}.scr{transition:.6s}.scr.off{opacity:0;transform:translateY(30px)}
+.topbar{background:#c5a059;color:#fff;padding:7px 24px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:600}
+.topbar a{color:#fff;text-decoration:none}
+nav{position:sticky;top:0;z-index:99;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.07);padding:10px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#0f172a;font-weight:800;font-size:20px}
+.brand img{height:46px;border-radius:6px;background:#9ca3af;padding:2px}
+.brand span{display:block;font-size:10px;color:#b48a3e;letter-spacing:1px}
+.links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.links a{color:#1e293b;text-decoration:none;font-size:14px;font-weight:600}
+.links a:hover,.links a.act{color:#b48a3e}
+.btn-gold{background:#c5a059;color:#fff!important;padding:10px 18px;border-radius:4px;font-weight:700!important}
+.chead{background:linear-gradient(180deg,#fdf8ee 0%,#ffffff 100%);text-align:center;padding:50px 20px 30px}
+.chead h1{margin:0;font-size:26px;color:#0f172a}
+.sec{max-width:1080px;margin:0 auto;padding:20px 20px 55px}
+.cards4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:32px}
+.icard{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:22px 16px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+.icircle{width:46px;height:46px;background:#c5a059;color:#fff;border-radius:50%;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.icard h3{margin:0 0 6px;font-size:15px;color:#0f172a}
+.icard p,.icard a{margin:0;font-size:13px;color:#475569;text-decoration:none;display:block}
+.icard a:hover{color:#b48a3e;font-weight:700}
+.split{display:grid;grid-template-columns:1.1fr 0.9fr;gap:26px;margin-bottom:34px}
+.box{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:28px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.box h2{margin:0 0 18px;font-size:19px;text-align:center;color:#0f172a}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.box input,.box textarea{width:100%;padding:11px;margin-bottom:12px;border:1px solid #cbd5e1;border-radius:6px;font-family:inherit;font-size:13.5px}
+.btn-send{background:#f59e0b;color:#0f172a;border:none;padding:11px 24px;border-radius:6px;font-weight:700;font-size:13.5px;cursor:pointer;display:block;margin:0 auto}
+.assist h3{margin:0 0 14px;font-size:18px;color:#0f172a}
+.assist ul{list-style:none;padding:0;margin:0 0 22px}
+.assist li{margin-bottom:11px;font-size:14px;color:#475569;padding-left:22px;position:relative}
+.assist li::before{content:"✔";color:#c5a059;position:absolute;left:0;font-weight:700}
+.btn-wide{width:100%;background:#c5a059;color:#fff;border:none;padding:13px;border-radius:6px;font-weight:700;font-size:14px;cursor:pointer}
+.map-wrap{border-radius:10px;overflow:hidden;border:1px solid #e2e8f0;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+footer{background:#090d16;color:#cbd5e1;padding:50px 24px 30px;font-size:13.5px}
+.fgrid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.3fr 0.8fr 1.1fr;gap:32px}
+footer h4{color:#fff;font-size:14px;letter-spacing:1px;margin:0 0 14px;padding-bottom:6px;border-bottom:2px solid #c5a059;display:inline-block}
+footer p{margin:0 0 10px;color:#94a3b8;line-height:1.7}
+footer a{color:#94a3b8;text-decoration:none;display:block;margin-bottom:7px}
+footer a:hover{color:#c5a059}
+.fbot{max-width:1100px;margin:30px auto 0;padding-top:18px;border-top:1px solid #1e293b;text-align:center;color:#64748b;font-size:12.5px}
+@media(max-width:800px){.split,.fgrid,.frow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<div class="topbar">
+  <div>✉️ <a href="mailto:shibanitechnical@gmail.com">shibanitechnical@gmail.com</a> &nbsp;|&nbsp; 📍 GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur - 713212</div>
+  <div>📞 <a href="tel:+916295503382">+91 62955 03382</a> &nbsp;|&nbsp; 💬 <a href="#" onclick="openWA('Hello Shibani Electricals');return false">WhatsApp: +91 97342 07705</a></div>
+</div>
 <nav>
   <a href="index.html" class="brand"><img src="logo.png" alt="Logo" onerror="this.style.display='none'"><div>SHIBANI ELECTRICALS<span>YOUR TRUST OUR PRIDE • SINCE 2005</span></div></a>
   <div class="links">
-    <a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About Us</a><a href="contact.html" class="act">Contact</a>
-    <a href="tel:+916295503382" class="cta">📞 Call Now</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.html">Our Products</a>
+    <a href="contact.html" class="act">Contact Us</a>
+    <a href="contact.html" class="btn-gold">Request-Pricing</a>
   </div>
 </nav>
-<header class="head">
-  <h1 class="pop">Contact & Store Location</h1>
-  <p class="pop">Visit our store in Bidhannagar, Durgapur or send your requirement directly on WhatsApp.</p>
+<header class="chead">
+  <h1 class="pop">Contact Us - Shibani Electricals | Bidhannagar, Durgapur</h1>
 </header>
 <section class="sec">
-  <div class="grid pop">
-    <div>
-      <h2 style="margin-top:0">Store Details</h2>
-      <div class="item"><strong>📍 Address:</strong>SHIBANI ELECTRICALS, GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur, Paschim Bardhaman, WB - 713212</div>
-      <div class="item"><strong>📞 Call:</strong><a href="tel:+916295503382">+91 62955 03382</a></div>
-      <div class="item"><strong>💬 WhatsApp:</strong><a href="#" onclick="openWA('Hello Shibani Electricals, I have an enquiry.');return false">+91 97342 07705</a></div>
-      <div class="item"><strong>✉️ Email:</strong><a href="mailto:shibanitechnical@gmail.com">shibanitechnical@gmail.com</a></div>
-      <div class="btns">
-        <button type="button" class="b-wa" onclick="openWA('Hello Shibani Electricals, please share your store location.')">💬 WhatsApp Us</button>
-        <a class="b-call" href="tel:+916295503382">📞 Call Now</a>
-        <a class="b-mail" href="mailto:shibanitechnical@https://gmail.com">✉️ Email Us</a>
-      </div>
+  <div class="cards4 pop">
+    <div class="icard">
+      <div class="icircle">📍</div>
+      <h3>Visit Our Store</h3>
+      <p>GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur - 713212</p>
     </div>
-    <form onsubmit="sendForm(event)">
-      <h2 style="margin-top:0">Send a Quick Enquiry</h2>
-      <input type="text" id="cname" placeholder="Your Name / Company Name" required>
-      <input type="tel" id="cphone" placeholder="Your Mobile Number" required>
-      <textarea id="cmsg" rows="4" placeholder="Write the items or brands you need..." required></textarea>
-      <button type="submit">Send Requirement on WhatsApp 💬</button>
+    <div class="icard">
+      <div class="icircle">📞</div>
+      <h3>Call & WhatsApp</h3>
+      <a href="tel:+916295503382">Call: +91 62955 03382</a>
+      <a href="#" onclick="openWA('Hello Shibani Electricals');return false">WA: +91 97342 07705</a>
+    </div>
+    <div class="icard">
+      <div class="icircle">✉️</div>
+      <h3>Email Us</h3>
+      <a href="mailto:shibanitechnical@gmail.com">shibanitechnical@gmail.com</a>
+    </div>
+    <div class="icard">
+      <div class="icircle">🕒</div>
+      <h3>Working Hours</h3>
+      <p>Mon - Sat: 9:30 AM - 8:30 PM<br>Sunday: Open Morning</p>
+    </div>
+  </div>
+  <div class="split scr">
+    <form class="box" onsubmit="sendContact(event)">
+      <h2>Get In Touch</h2>
+      <div class="frow">
+        <input type="text" id="cn" placeholder="Your Name" required>
+        <input type="email" id="ce" placeholder="Your Email">
+      </div>
+      <div class="frow">
+        <input type="text" id="cs" placeholder="Subject">
+        <input type="tel" id="cp" placeholder="Phone Number" required>
+      </div>
+      <textarea id="cm" rows="4" placeholder="Your Message / Material List" required></textarea>
+      <button type="submit" class="btn-send">Send Message</button>
     </form>
+    <div class="box assist">
+      <h3>Need Immediate Assistance?</h3>
+      <ul>
+        <li>Call Now for Retail & Industrial Quote</li>
+        <li>Send Material List on WhatsApp for Fast Pricing</li>
+        <li>GST Billing Available for Contractors & Companies</li>
+      </ul>
+      <button type="button" class="btn-wide" onclick="openWA('Hello Shibani Electricals, I need an immediate quotation.')">Chat on WhatsApp Now 💬</button>
+    </div>
+  </div>
+  <div class="map-wrap scr">
+    <iframe src="https://google.com" width="100%" height="340" style="border:0;display:block" allowfullscreen="" loading="lazy"></iframe>
   </div>
 </section>
 <footer>
-  <strong style="color:#fff;font-size:16px">SHIBANI ELECTRICALS</strong> • Your Trust Our Pride (Since 2005)<br>
-  GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur, Paschim Bardhaman, WB - 713212<br>
-  Call: <a href="tel:+916295503382">+91 62955 03382</a> | WhatsApp: <a href="#" onclick="openWA('Hello Shibani Electricals');return false">+91 97342 07705</a> | Email: <a href="mailto:shibanitechnical@gmail.com">shibanitechnical@gmail.com</a>
+  <div class="fgrid">
+    <div>
+      <h4>ABOUT US</h4>
+      <p>Established in 2005 at Bidhannagar, Durgapur, Shibani Electricals is built on the motto "Your Trust Our Pride". We supply 100% genuine residential and industrial electrical goods from top national & global brands.</p>
+    </div>
+    <div>
+      <h4>QUICK LINKS</h4>
+      <a href="index.html">» Home</a>
+      <a href="about.html">» About Us</a>
+      <a href="products.html">» Our Products</a>
+      <a href="contact.html">» Contact Us</a>
+    </div>
+    <div>
+      <h4>CONTACT DETAILS</h4>
+      <p>📍 GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur - 713212</p>
+      <a href="tel:+916295503382">📞 +91 62955 03382</a>
+      <a href="#" onclick="openWA('Hello Shibani Electricals');return false">💬 +91 97342 07705 (WhatsApp)</a>
+      <a href="mailto:shibanitechnical@gmail.com">✉️ shibanitechnical@gmail.com</a>
+    </div>
+  </div>
+  <div class="fbot">© Shibani Electricals (Since 2005) • Your Trust Our Pride</div>
 </footer>
 <script>
-function openWA(msg){
-  var base=['https://','https://whatsapp.com'].join('');
-  window.open(base+encodeURIComponent(msg),'_blank');
-}
-function sendForm(e){
-  e.preventDefault();
-  var n=document.getElementById('cname').value;
-  var p=document.getElementById('cphone').value;
-  var m=document.getElementById('cmsg').value;
-  openWA('Hello Shibani Electricals,\nName: '+n+'\nPhone: '+p+'\nRequirement: '+m);
-}
+function openWA(t){var u=['https://','wa.me/919734207705?text='].join('');window.open(u+encodeURIComponent(t),'_blank');}
+function sendContact(e){e.preventDefault();openWA('Hello Shibani Electricals,\nName: '+cn.value+'\nEmail: '+ce.value+'\nSubject: '+cs.value+'\nPhone: '+cp.value+'\nMessage: '+cm.value);}
+const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.remove('off')}),{threshold:.1});
+document.querySelectorAll('.scr').forEach(el=>{el.classList.add('off');o.observe(el)});
 </script>
 </body>
 </html>
