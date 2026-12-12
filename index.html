@@ -3,23 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SHIBANI ELECTRICALS | Bidhannagar, Durgapur</title>
+  <title>SHIBANI ELECTRICALS | Home - Bidhannagar, Durgapur</title>
   <style>
     :root {
       --primary: #0f172a;
       --secondary: #1e3a8a;
       --accent: #f59e0b;
-      --accent-hover: #d97706;
       --whatsapp: #25D366;
       --whatsapp-dark: #16a34a;
       --bg-light: #f8fafc;
       --text-dark: #0f172a;
       --text-muted: #475569;
     }
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; }
     body {
       font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       margin: 0;
@@ -28,14 +24,11 @@
       color: var(--text-dark);
       line-height: 1.6;
     }
-
-    /* STICKY NAVBAR */
     nav {
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(15, 23, 42, 0.96);
-      backdrop-filter: blur(8px);
+      background: rgba(15, 23, 42, 0.97);
       border-bottom: 2px solid var(--accent);
       padding: 14px 24px;
       display: flex;
@@ -50,16 +43,11 @@
       font-weight: 800;
       letter-spacing: 1px;
       text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
-    .nav-logo span {
-      color: var(--accent);
-    }
+    .nav-logo span { color: var(--accent); }
     .nav-links {
       display: flex;
-      gap: 20px;
+      gap: 18px;
       align-items: center;
       flex-wrap: wrap;
     }
@@ -70,25 +58,19 @@
       font-weight: 600;
       transition: color 0.2s;
     }
-    .nav-links a:hover {
-      color: var(--accent);
-    }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); }
     .nav-cta {
       background: var(--accent);
       color: #0f172a !important;
-      padding: 8px 16px;
+      padding: 8px 15px;
       border-radius: 6px;
       font-weight: 700 !important;
     }
-
-    /* HERO SECTION */
     .hero {
       background: radial-gradient(circle at top right, #1d4ed8 0%, #1e3a8a 40%, #0f172a 95%);
       color: #ffffff;
-      padding: 75px 20px 65px;
+      padding: 80px 20px 70px;
       text-align: center;
-      position: relative;
-      overflow: hidden;
     }
     .hero-badge {
       display: inline-block;
@@ -99,7 +81,6 @@
       border-radius: 50px;
       font-size: 13px;
       font-weight: 700;
-      letter-spacing: 0.8px;
       margin-bottom: 18px;
     }
     .hero h1 {
@@ -107,12 +88,9 @@
       max-width: 820px;
       font-size: 42px;
       font-weight: 800;
-      letter-spacing: 1px;
       line-height: 1.2;
     }
-    .hero h1 span {
-      color: var(--accent);
-    }
+    .hero h1 span { color: var(--accent); }
     .hero p {
       margin: 0 auto 30px;
       max-width: 680px;
@@ -133,11 +111,9 @@
       text-decoration: none;
       font-weight: 700;
       font-size: 15px;
-      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
-      transition: transform 0.2s;
     }
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.12);
       border: 1px solid rgba(255, 255, 255, 0.35);
       color: #ffffff;
       padding: 14px 28px;
@@ -145,16 +121,7 @@
       text-decoration: none;
       font-weight: 700;
       font-size: 15px;
-      transition: background 0.2s, transform 0.2s;
     }
-    .btn-primary:hover, .btn-secondary:hover {
-      transform: translateY(-2px);
-    }
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.2);
-    }
-
-    /* BRANDS RIBBON */
     .brands-ribbon {
       background: #ffffff;
       padding: 20px;
@@ -184,8 +151,6 @@
       font-weight: 700;
       font-size: 14px;
     }
-
-    /* SECTIONS GENERAL */
     .section {
       max-width: 1120px;
       margin: 0 auto;
@@ -193,7 +158,7 @@
     }
     .section-header {
       text-align: center;
-      margin-bottom: 42px;
+      margin-bottom: 40px;
     }
     .section-header span {
       color: #2563eb;
@@ -207,182 +172,48 @@
       font-size: 32px;
       color: var(--primary);
     }
-    .section-header p {
-      margin: 0 auto;
-      max-width: 600px;
-      color: var(--text-muted);
-      font-size: 15px;
-    }
-
-    /* PRODUCT GRID */
-    .products-grid {
+    .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 26px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
     }
-    .product-card {
+    .highlight-card {
       background: #ffffff;
+      padding: 28px;
       border-radius: 14px;
-      overflow: hidden;
       border: 1px solid #e2e8f0;
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
-    .product-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 16px 32px rgba(30, 58, 138, 0.12);
-      border-color: #93c5fd;
+    .highlight-icon {
+      font-size: 36px;
+      margin-bottom: 12px;
     }
-    .card-banner {
-      height: 165px;
-      background: linear-gradient(135deg, #1e293b 0%, #1e3a8a 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 52px;
-      position: relative;
-    }
-    .card-banner img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .card-tag {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      background: var(--accent);
-      color: #0f172a;
-      font-size: 11px;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 4px;
-      z-index: 2;
-    }
-    .card-body {
-      padding: 22px;
-    }
-    .card-body h3 {
+    .highlight-card h3 {
       margin: 0 0 8px;
       font-size: 20px;
       color: var(--primary);
     }
-    .card-body p {
+    .highlight-card p {
       margin: 0 0 16px;
-      font-size: 14px;
       color: var(--text-muted);
+      font-size: 14px;
     }
-    .card-footer {
-      padding: 0 22px 22px;
-    }
-    .btn-card {
-      display: block;
-      text-align: center;
-      background: #eff6ff;
+    .text-link {
       color: #1d4ed8;
-      border: 1px solid #bfdbfe;
-      padding: 11px;
-      border-radius: 8px;
+      font-weight: 700;
       text-decoration: none;
-      font-weight: 700;
       font-size: 14px;
-      transition: all 0.2s;
     }
-    .btn-card:hover {
-      background: var(--whatsapp-dark);
+    .cta-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
       color: #ffffff;
-      border-color: var(--whatsapp-dark);
-    }
-
-    /* WHY CHOOSE US */
-    .features-bg {
-      background: #0f172a;
-      color: #ffffff;
-      padding: 65px 20px;
-    }
-    .features-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-    }
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 24px;
-    }
-    .feature-box {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      padding: 24px;
-      border-radius: 12px;
-    }
-    .feature-icon {
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-    .feature-box h3 {
-      margin: 0 0 8px;
-      font-size: 18px;
-      color: var(--accent);
-    }
-    .feature-box p {
-      margin: 0;
-      font-size: 14px;
-      color: #cbd5e1;
-    }
-
-    /* CONTACT & QUICK QUOTE */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 30px;
-      background: #ffffff;
-      padding: 35px;
       border-radius: 16px;
-      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
-      border: 1px solid #e2e8f0;
+      padding: 40px 28px;
+      text-align: center;
+      margin-top: 20px;
     }
-    .contact-info h3 {
-      margin: 0 0 14px;
-      font-size: 24px;
-      color: var(--primary);
-    }
-    .contact-item {
-      margin-bottom: 16px;
-      font-size: 15px;
-      color: var(--text-muted);
-    }
-    .contact-item strong {
-      display: block;
-      color: var(--primary);
-      margin-bottom: 2px;
-    }
-    .quote-form input, .quote-form textarea {
-      width: 100%;
-      padding: 12px 14px;
-      margin-bottom: 14px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 14px;
-    }
-    .quote-form button {
-      width: 100%;
-      background: linear-gradient(135deg, #25D366 0%, #16a34a 100%);
-      color: #ffffff;
-      border: none;
-      padding: 14px;
-      border-radius: 8px;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    /* FLOATING WHATSAPP BUTTON */
+    .cta-banner h2 { margin: 0 0 10px; font-size: 28px; }
+    .cta-banner p { margin: 0 0 22px; color: #cbd5e1; }
     .float-wa {
       position: fixed;
       bottom: 22px;
@@ -397,8 +228,6 @@
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
       z-index: 999;
     }
-
-    /* FOOTER */
     footer {
       background: #090d16;
       color: #94a3b8;
@@ -406,23 +235,88 @@
       padding: 35px 20px;
       font-size: 14px;
     }
-    footer strong {
-      color: #ffffff;
-      font-size: 17px;
-      letter-spacing: 0.5px;
-    }
-
-    @media (max-width: 600px) {
-      .hero h1 { font-size: 30px; }
-      .contact-grid { padding: 22px; }
-    }
+    footer strong { color: #ffffff; font-size: 17px; }
+    @media (max-width: 600px) { .hero h1 { font-size: 30px; } }
   </style>
 </head>
 <body>
 
-  <!-- NAVIGATION BAR -->
   <nav>
-    <a href="#" class="nav-logo">⚡ SHIBANI <span>ELECTRICALS</span></a>
+    <a href="index.html" class="nav-logo">⚡ SHIBANI <span>ELECTRICALS</span></a>
     <div class="nav-links">
-      <a href="#products">Products</a>
-      <a href="#why-us">Why Us</a>
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="tel:+919734207706" class="nav-cta">📞 Call Now</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-badge">⚡ RETAIL & INDUSTRIAL ELECTRICAL SUPPLIER • DURGAPUR</div>
+    <h1>Powering Homes & Industries with <span>Trusted Brands</span></h1>
+    <p>Welcome to Shibani Electricals in Bidhannagar, Durgapur—your dependable source for genuine wires, armoured cables, modular switches, switchgear, LED lighting, and electrical appliances.</p>
+    <div class="hero-buttons">
+      <a class="btn-primary" href="https://wa.me." target="_blank">💬 Get Instant Quote on WhatsApp</a>
+      <a class="btn-secondary" href="products.html">Browse Full Catalogue →</a>
+    </div>
+  </section>
+
+  <div class="brands-ribbon">
+    <p>Authorised Stockist & Supplier of Leading Brands</p>
+    <div class="brand-list">
+      <span class="brand-pill">HAVELLS</span>
+      <span class="brand-pill">SIEMENS</span>
+      <span class="brand-pill">SCHNEIDER ELECTRIC</span>
+      <span class="brand-pill">POLYCAB</span>
+      <span class="brand-pill">FINOLEX</span>
+      <span class="brand-pill">ANCHOR</span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-header">
+      <span>What We Offer</span>
+      <h2>Complete Electrical Solutions Under One Roof</h2>
+    </div>
+
+    <div class="grid-3">
+      <div class="highlight-card">
+        <div class="highlight-icon">🔌</div>
+        <h3>Wires, Cables & Conduits</h3>
+        <p>ISI-certified FR/FRLS copper house wires, submersible cables, LT/HT armoured cables, and heavy-duty PVC conduits.</p>
+        <a href="products.html" class="text-link">View Wires & Cables →</a>
+      </div>
+
+      <div class="highlight-card">
+        <div class="highlight-icon">⚡</div>
+        <h3>Switches & Industrial Switchgear</h3>
+        <p>Designer modular switches, sockets, MCBs, RCCBs, MCCBs, contactors, relays, and distribution boards.</p>
+        <a href="products.html" class="text-link">View Switchgear →</a>
+      </div>
+
+      <div class="highlight-card">
+        <div class="highlight-icon">💡</div>
+        <h3>LED Lighting & Fans</h3>
+        <p>Energy-efficient LED bulbs, false-ceiling panels, industrial floodlights, and high-speed BLDC & induction fans.</p>
+        <a href="products.html" class="text-link">View Lights & Fans →</a>
+      </div>
+    </div>
+
+    <div class="cta-banner">
+      <h2>Have a House Wiring or Industrial Material List?</h2>
+      <p>Send your list directly to our WhatsApp number and get a fast, competitive price estimate with GST invoice options.</p>
+      <a class="btn-primary" href="contact.html">Send Material List / Contact Us</a>
+    </div>
+  </section>
+
+  <a class="float-wa" href="https://wa.me." target="_blank">💬 WhatsApp Us</a>
+
+  <footer>
+    <strong>SHIBANI ELECTRICALS</strong><br>
+    GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur, Paschim Bardhaman, West Bengal - 713212<br>
+    Call / WhatsApp: +91 97342 07706
+  </footer>
+
+</body>
+</html>
