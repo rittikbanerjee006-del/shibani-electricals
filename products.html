@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Products | SHIBANI ELECTRICALS - Durgapur</title>
+  <title>Products | SHIBANI ELECTRICALS - Since 2005</title>
   <style>
     :root {
       --primary: #0f172a;
-      --secondary: #1e3a8a;
+      --brand-blue: #0047ab;
       --accent: #f59e0b;
       --whatsapp-dark: #16a34a;
       --bg-light: #f8fafc;
@@ -22,28 +22,57 @@
       background-color: var(--bg-light);
       color: var(--text-dark);
       line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(45px) scale(0.97);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0) scale(1);
     }
     nav {
       position: sticky;
       top: 0;
       z-index: 1000;
       background: rgba(15, 23, 42, 0.97);
-      border-bottom: 2px solid var(--accent);
-      padding: 14px 24px;
+      border-bottom: 3px solid var(--accent);
+      padding: 10px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
     }
-    .nav-logo {
-      color: #ffffff;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: 1px;
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
       text-decoration: none;
     }
-    .nav-logo span { color: var(--accent); }
+    .nav-brand img {
+      height: 44px;
+      width: auto;
+      border-radius: 6px;
+      background: #9ca3af;
+      padding: 2px;
+    }
+    .nav-brand-text {
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      line-height: 1.1;
+    }
+    .nav-brand-text span {
+      display: block;
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 1.2px;
+    }
     .nav-links {
       display: flex;
       gap: 18px;
@@ -65,13 +94,13 @@
       font-weight: 700 !important;
     }
     .page-header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #0047ab 100%);
       color: #ffffff;
       text-align: center;
       padding: 55px 20px;
     }
     .page-header h1 { margin: 0 0 10px; font-size: 36px; }
-    .page-header p { margin: 0 auto; max-width: 620px; color: #cbd5e1; font-size: 16px; }
+    .page-header p { margin: 0 auto; max-width: 620px; color: #e2e8f0; font-size: 16px; }
     .section {
       max-width: 1120px;
       margin: 0 auto;
@@ -95,11 +124,11 @@
     }
     .product-card:hover {
       transform: translateY(-6px);
-      box-shadow: 0 16px 32px rgba(30, 58, 138, 0.12);
+      box-shadow: 0 16px 32px rgba(0, 71, 171, 0.14);
     }
     .card-banner {
       height: 165px;
-      background: linear-gradient(135deg, #1e293b 0%, #1e3a8a 100%);
+      background: linear-gradient(135deg, #1e293b 0%, #0047ab 100%);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -133,7 +162,7 @@
       display: block;
       text-align: center;
       background: #eff6ff;
-      color: #1d4ed8;
+      color: var(--brand-blue);
       border: 1px solid #bfdbfe;
       padding: 11px;
       border-radius: 8px;
@@ -174,7 +203,13 @@
 <body>
 
   <nav>
-    <a href="index.html" class="nav-logo">⚡ SHIBANI <span>ELECTRICALS</span></a>
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="Shibani Logo" onerror="this.style.display='none'">
+      <div class="nav-brand-text">
+        SHIBANI ELECTRICALS
+        <span>YOUR TRUST OUR PRIDE • SINCE 2005</span>
+      </div>
+    </a>
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="products.html" class="active">Products</a>
@@ -185,14 +220,14 @@
   </nav>
 
   <header class="page-header">
-    <h1>Our Product Catalogue</h1>
-    <p>Genuine electrical materials for residential wiring, commercial buildings, and industrial plants in Durgapur.</p>
+    <h1 class="reveal">Our Product Catalogue</h1>
+    <p class="reveal">Genuine electrical materials for residential wiring, commercial buildings, and industrial plants in Durgapur.</p>
   </header>
 
   <section class="section">
     <div class="products-grid">
 
-      <div class="product-card">
+      <div class="product-card reveal">
         <div>
           <div class="card-banner">
             💡
@@ -205,11 +240,11 @@
           </div>
         </div>
         <div class="card-footer">
-          <a class="btn-card" href="https://wa.me." target="_blank">Ask Price on WhatsApp →</a>
+          <a class="btn-card" href="https://wa.me/919734207706?text=Hello%20Shibani%20Electricals,%20please%20share%20rates%20for%20LED%20Lights%20%26%20Panels." target="_blank">Ask Price on WhatsApp →</a>
         </div>
       </div>
 
-      <div class="product-card">
+      <div class="product-card reveal">
         <div>
           <div class="card-banner">
             🔌
@@ -222,11 +257,11 @@
           </div>
         </div>
         <div class="card-footer">
-          <a class="btn-card" href="https://wa.me." target="_blank">Ask Price on WhatsApp →</a>
+          <a class="btn-card" href="https://wa.me/919734207706?text=Hello%20Shibani%20Electricals,%20please%20share%20rates%20for%20Wires%20%26%20Cables." target="_blank">Ask Price on WhatsApp →</a>
         </div>
       </div>
 
-      <div class="product-card">
+      <div class="product-card reveal">
         <div>
           <div class="card-banner">
             ⚡
@@ -239,11 +274,11 @@
           </div>
         </div>
         <div class="card-footer">
-          <a class="btn-card" href="https://wa.me." target="_blank">Ask Price on WhatsApp →</a>
+          <a class="btn-card" href="https://wa.me/919734207706?text=Hello%20Shibani%20Electricals,%20please%20share%20rates%20for%20Switches%20%26%20Switchgear." target="_blank">Ask Price on WhatsApp →</a>
         </div>
       </div>
 
-      <div class="product-card">
+      <div class="product-card reveal">
         <div>
           <div class="card-banner">
             🌀
@@ -255,11 +290,11 @@
           </div>
         </div>
         <div class="card-footer">
-          <a class="btn-card" href="https://wa.me." target="_blank">Ask Price on WhatsApp →</a>
+          <a class="btn-card" href="https://wa.me/919734207706?text=Hello%20Shibani%20Electricals,%20please%20share%20rates%20for%20Fans." target="_blank">Ask Price on WhatsApp →</a>
         </div>
       </div>
 
-      <div class="product-card">
+      <div class="product-card reveal">
         <div>
           <div class="card-banner">
             🛠️
@@ -271,30 +306,9 @@
           </div>
         </div>
         <div class="card-footer">
-          <a class="btn-card" href="https://wa.me." target="_blank">Ask Price on WhatsApp →</a>
+          <a class="btn-card" href="https://wa.me/919734207706?text=Hello%20Shibani%20Electricals,%20please%20share%20rates%20for%20Conduits%20%26%20Accessories." target="_blank">Ask Price on WhatsApp →</a>
         </div>
       </div>
 
-      <div class="product-card">
+      <div class="product-card reveal">
         <div>
-          <div class="card-banner">
-            🔥
-            <img src="appliances.jpg" alt="Geysers and Appliances" onerror="this.style.display='none'">
-          </div>
-          <div class="card-body">
-            <h3>Geysers & Home Appliances</h3>
-            <p>Instant & storage water heaters, room heaters, voltage stabilizers, and essential electrical appliances.</p>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a class="btn-card" href="https://wa.me." target="_blank">Ask Price on WhatsApp →</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <a class="float-wa" href="https://wa.me." target="_blank">💬 WhatsApp Us</a>
-
-  <footer>
-    <strong>SHIBANI ELECTRICALS</strong><br>
