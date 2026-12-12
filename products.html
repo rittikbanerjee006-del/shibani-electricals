@@ -3,91 +3,132 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Products | SHIBANI ELECTRICALS - Since 2005</title>
+<title>Our Products | SHIBANI ELECTRICALS - Since 2005</title>
 <style>
-*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#f8fafc;color:#0f172a;line-height:1.6}
+*{box-sizing:border-box}body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#fff;color:#1e293b;line-height:1.6}
 @keyframes pop{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
 .pop{animation:pop .6s ease-out both}.scr{transition:.6s}.scr.off{opacity:0;transform:translateY(30px)}
-nav{position:sticky;top:0;z-index:99;background:#0f172a;border-bottom:3px solid #f59e0b;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:800;font-size:18px}
-.brand img{height:40px;border-radius:6px;background:#9ca3af;padding:2px}
-.brand span{display:block;font-size:10px;color:#f59e0b}
-.links{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
-.links a{color:#cbd5e1;text-decoration:none;font-size:14px;font-weight:600}
-.links a.act,.links a:hover{color:#f59e0b}
-.cta{background:#f59e0b;color:#0f172a!important;padding:7px 14px;border-radius:6px;font-weight:700!important}
-.head{background:linear-gradient(135deg,#0f172a,#0047ab);color:#fff;text-align:center;padding:48px 20px}
-.head h1{margin:0 0 8px;font-size:32px}.head p{margin:0;color:#e2e8f0}
-.sec{max-width:1080px;margin:0 auto;padding:45px 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.card{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #e2e8f0;box-shadow:0 4px 14px rgba(0,0,0,.05);display:flex;flex-direction:column;justify-content:space-between}
-.banner{height:145px;background:linear-gradient(135deg,#1e293b,#0047ab);display:flex;align-items:center;justify-content:center;font-size:46px;position:relative}
-.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;top:10px;right:10px;background:#f59e0b;color:#0f172a;font-size:11px;font-weight:800;padding:3px 9px;border-radius:4px;z-index:2}
-.body{padding:20px}.body h3{margin:0 0 6px;font-size:19px}.body p{margin:0;font-size:14px;color:#475569}
-.foot{padding:0 20px 20px}
-.btn{width:100%;background:#eff6ff;color:#0047ab;border:1px solid #bfdbfe;padding:10px;border-radius:8px;font-weight:700;font-size:14px;cursor:pointer}
-.btn:hover{background:#16a34a;color:#fff;border-color:#16a34a}
-footer{background:#090d16;color:#94a3b8;text-align:center;padding:28px 15px;font-size:13px;line-height:1.8}
-footer a{color:#cbd5e1;text-decoration:none}
+.topbar{background:#c5a059;color:#fff;padding:7px 24px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:600}
+.topbar a{color:#fff;text-decoration:none}
+nav{position:sticky;top:0;z-index:99;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.07);padding:10px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#0f172a;font-weight:800;font-size:20px}
+.brand img{height:46px;border-radius:6px;background:#9ca3af;padding:2px}
+.brand span{display:block;font-size:10px;color:#b48a3e;letter-spacing:1px}
+.links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.links a{color:#1e293b;text-decoration:none;font-size:14px;font-weight:600}
+.links a:hover,.links a.act{color:#b48a3e}
+.btn-gold{background:#c5a059;color:#fff!important;padding:10px 18px;border-radius:4px;font-weight:700!important}
+.sec{max-width:1100px;margin:0 auto;padding:55px 20px;text-align:center}
+.sub{color:#b48a3e;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.sec h1{margin:0 auto 45px;font-size:28px;color:#0f172a;max-width:650px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px}
+.scard{background:#fff;border-radius:10px;border:1px solid #e2e8f0;box-shadow:0 8px 24px rgba(0,0,0,.07);overflow:hidden;padding-bottom:26px;transition:transform .25s}
+.scard:hover{transform:translateY(-6px)}
+.simg{height:175px;background:linear-gradient(135deg,#0f172a,#0047ab);position:relative;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:18px;letter-spacing:1px}
+.simg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scircle{width:64px;height:64px;background:#fff;border-radius:50%;margin:-32px auto 12px;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 4px 12px rgba(0,0,0,.15);border:2px solid #f1f5f9}
+.scard h3{margin:0 0 8px;font-size:19px;color:#0f172a}
+.scard p{margin:0 20px 18px;font-size:13.5px;color:#475569}
+.sdot{width:34px;height:34px;border-radius:50%;background:#1e293b;color:#fff;border:none;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .2s}
+.sdot:hover{background:#c5a059}
+footer{background:#090d16;color:#cbd5e1;padding:50px 24px 30px;font-size:13.5px}
+.fgrid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.3fr 0.8fr 1.1fr;gap:32px}
+footer h4{color:#fff;font-size:14px;letter-spacing:1px;margin:0 0 14px;padding-bottom:6px;border-bottom:2px solid #c5a059;display:inline-block}
+footer p{margin:0 0 10px;color:#94a3b8;line-height:1.7}
+footer a{color:#94a3b8;text-decoration:none;display:block;margin-bottom:7px}
+footer a:hover{color:#c5a059}
+.fbot{max-width:1100px;margin:30px auto 0;padding-top:18px;border-top:1px solid #1e293b;text-align:center;color:#64748b;font-size:12.5px}
+@media(max-width:800px){.fgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<div class="topbar">
+  <div>✉️ <a href="mailto:shibanitechnical@gmail.com">shibanitechnical@gmail.com</a> &nbsp;|&nbsp; 📍 GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur - 713212</div>
+  <div>📞 <a href="tel:+916295503382">+91 62955 03382</a> &nbsp;|&nbsp; 💬 <a href="#" onclick="openWA('Hello Shibani Electricals');return false">WhatsApp: +91 97342 07705</a></div>
+</div>
 <nav>
   <a href="index.html" class="brand"><img src="logo.png" alt="Logo" onerror="this.style.display='none'"><div>SHIBANI ELECTRICALS<span>YOUR TRUST OUR PRIDE • SINCE 2005</span></div></a>
   <div class="links">
-    <a href="index.html">Home</a><a href="products.html" class="act">Products</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
-    <a href="tel:+916295503382" class="cta">📞 Call Now</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.html" class="act">Our Products</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="contact.html" class="btn-gold">Request-Pricing</a>
   </div>
 </nav>
-<header class="head">
-  <h1 class="pop">Our Product Catalogue</h1>
-  <p class="pop">Genuine electrical materials for residential, commercial, and industrial needs in Durgapur.</p>
-</header>
 <section class="sec">
-  <div class="grid">
-    <div class="card pop">
-      <div><div class="banner">💡<span class="tag">POPULAR</span><img src="lights.jpg" alt="LED Lights" onerror="this.style.display='none'"></div>
-      <div class="body"><h3>LED Lights & Panels</h3><p>Energy-efficient LED bulbs, ceiling panels, street lights, floodlights, and decorative fixtures.</p></div></div>
-      <div class="foot"><button class="btn" onclick="openWA('Hello Shibani Electricals, please share rates for LED Lights & Panels.')">Ask Price on WhatsApp →</button></div>
+  <div class="sub pop">Our Best Products</div>
+  <h1 class="pop">Specialized In Wires, Switchgear, LED Lighting & Industrial Supplies</h1>
+  <div class="grid3">
+    <div class="scard pop">
+      <div class="simg">WIRES & CABLES<img src="wires.jpg" alt="Wires" onerror="this.style.display='none'"></div>
+      <div class="scircle">🔌</div>
+      <h3>Wires & Armoured Cables</h3>
+      <p>ISI-certified FR/FRLS copper house wires, submersible cables, and LT/HT armoured cables from Polycab, Finolex & Havells.</p>
+      <button class="sdot" title="Ask Price on WhatsApp" onclick="openWA('Hello Shibani Electricals, please share rates for Wires & Cables.')">→</button>
     </div>
-    <div class="card pop">
-      <div><div class="banner">🔌<span class="tag">ISI CERTIFIED</span><img src="wires.jpg" alt="Wires" onerror="this.style.display='none'"></div>
-      <div class="body"><h3>House Wires & Armoured Cables</h3><p>FR/FRLS copper house wires, submersible cables, and heavy-duty LT/HT armoured cables.</p></div></div>
-      <div class="foot"><button class="btn" onclick="openWA('Hello Shibani Electricals, please share rates for Wires & Cables.')">Ask Price on WhatsApp →</button></div>
+    <div class="scard pop">
+      <div class="simg">SWITCHGEAR & MCB<img src="switches.jpg" alt="Switchgear" onerror="this.style.display='none'"></div>
+      <div class="scircle">⚡</div>
+      <h3>Switches & Switchgear</h3>
+      <p>Designer modular switches, sockets, MCBs, RCCBs, MCCBs, contactors, and distribution boards from Siemens, Schneider & Havells.</p>
+      <button class="sdot" title="Ask Price on WhatsApp" onclick="openWA('Hello Shibani Electricals, please share rates for Switches & Switchgear.')">→</button>
     </div>
-    <div class="card pop">
-      <div><div class="banner">⚡<span class="tag">INDUSTRIAL & HOME</span><img src="switches.jpg" alt="Switchgear" onerror="this.style.display='none'"></div>
-      <div class="body"><h3>Switches & Switchgear</h3><p>Modular switches, sockets, MCBs, RCCBs, MCCBs, contactors, relays, and DB boxes.</p></div></div>
-      <div class="foot"><button class="btn" onclick="openWA('Hello Shibani Electricals, please share rates for Switches & Switchgear.')">Ask Price on WhatsApp →</button></div>
+    <div class="scard pop">
+      <div class="simg">LIGHTING & FANS<img src="lights.jpg" alt="Lighting" onerror="this.style.display='none'"></div>
+      <div class="scircle">💡</div>
+      <h3>LED Lights, Fans & Appliances</h3>
+      <p>Architectural LED ceiling panels, street & floodlights, high-speed BLDC ceiling fans, exhaust fans, and water heaters.</p>
+      <button class="sdot" title="Ask Price on WhatsApp" onclick="openWA('Hello Shibani Electricals, please share rates for LED Lights, Fans & Appliances.')">→</button>
     </div>
-    <div class="card scr">
-      <div><div class="banner">🌀<img src="fans.jpg" alt="Fans" onerror="this.style.display='none'"></div>
-      <div class="body"><h3>Ceiling, Wall & Exhaust Fans</h3><p>High-speed BLDC & induction ceiling fans, pedestal fans, and industrial exhaust fans.</p></div></div>
-      <div class="foot"><button class="btn" onclick="openWA('Hello Shibani Electricals, please share rates for Fans.')">Ask Price on WhatsApp →</button></div>
+    <div class="scard scr">
+      <div class="simg">CONDUITS & LUGS<img src="conduits.jpg" alt="Conduits" onerror="this.style.display='none'"></div>
+      <div class="scircle">🛠️</div>
+      <h3>PVC Conduits, Lugs & Glands</h3>
+      <p>Heavy-gauge PVC pipes, junction boxes, cable trays, copper/aluminium lugs, cable glands, and insulation tapes.</p>
+      <button class="sdot" title="Ask Price on WhatsApp" onclick="openWA('Hello Shibani Electricals, please share rates for PVC Conduits, Lugs & Glands.')">→</button>
     </div>
-    <div class="card scr">
-      <div><div class="banner">🛠️<img src="conduits.jpg" alt="Conduits" onerror="this.style.display='none'"></div>
-      <div class="body"><h3>PVC Conduits, Lugs & Glands</h3><p>Heavy-gauge PVC pipes, junction boxes, cable trays, copper/aluminium lugs, and cable glands.</p></div></div>
-      <div class="foot"><button class="btn" onclick="openWA('Hello Shibani Electricals, please share rates for PVC Conduits, Lugs & Glands.')">Ask Price on WhatsApp →</button></div>
+    <div class="scard scr">
+      <div class="simg">INDUSTRIAL SUPPLY<img src="industrial.jpg" alt="Industrial" onerror="this.style.display='none'"></div>
+      <div class="scircle">🏭</div>
+      <h3>Industrial Electricals</h3>
+      <p>Panel accessories, digital meters, timers, relays, and bulk project materials with GST billing for Durgapur industries.</p>
+      <button class="sdot" title="Ask Price on WhatsApp" onclick="openWA('Hello Shibani Electricals, please share rates for Industrial Electrical Materials.')">→</button>
     </div>
-    <div class="card scr">
-      <div><div class="banner">🔥<img src="appliances.jpg" alt="Geysers" onerror="this.style.display='none'"></div>
-      <div class="body"><h3>Geysers & Home Appliances</h3><p>Instant & storage water heaters, room heaters, voltage stabilizers, and home appliances.</p></div></div>
-      <div class="foot"><button class="btn" onclick="openWA('Hello Shibani Electricals, please share rates for Geysers & Appliances.')">Ask Price on WhatsApp →</button></div>
+    <div class="scard scr">
+      <div class="simg">HOME APPLIANCES<img src="appliances.jpg" alt="Appliances" onerror="this.style.display='none'"></div>
+      <div class="scircle">🔥</div>
+      <h3>Geysers & Stabilizers</h3>
+      <p>Instant & storage water heaters, room heaters, voltage stabilizers, and essential domestic electrical appliances.</p>
+      <button class="sdot" title="Ask Price on WhatsApp" onclick="openWA('Hello Shibani Electricals, please share rates for Geysers & Stabilizers.')">→</button>
     </div>
   </div>
 </section>
 <footer>
-  <strong style="color:#fff;font-size:16px">SHIBANI ELECTRICALS</strong> • Your Trust Our Pride (Since 2005)<br>
-  GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur, Paschim Bardhaman, WB - 713212<br>
-  Call: <a href="tel:+916295503382">+91 62955 03382</a> | WhatsApp: <a href="#" onclick="openWA('Hello Shibani Electricals');return false">+91 97342 07705</a> | Email: <a href="mailto:shibanitechnical@gmail.com">shibanitechnical@gmail.com</a>
+  <div class="fgrid">
+    <div>
+      <h4>ABOUT US</h4>
+      <p>Established in 2005 at Bidhannagar, Durgapur, Shibani Electricals is built on the motto "Your Trust Our Pride". We supply 100% genuine residential and industrial electrical goods from top national & global brands.</p>
+    </div>
+    <div>
+      <h4>QUICK LINKS</h4>
+      <a href="index.html">» Home</a>
+      <a href="about.html">» About Us</a>
+      <a href="products.html">» Our Products</a>
+      <a href="contact.html">» Contact Us</a>
+    </div>
+    <div>
+      <h4>CONTACT DETAILS</h4>
+      <p>📍 GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur - 713212</p>
+      <a href="tel:+916295503382">📞 +91 62955 03382</a>
+      <a href="#" onclick="openWA('Hello Shibani Electricals');return false">💬 +91 97342 07705 (WhatsApp)</a>
+      <a href="mailto:shibanitechnical@gmail.com">✉️ shibanitechnical@gmail.com</a>
+    </div>
+  </div>
+  <div class="fbot">© Shibani Electricals (Since 2005) • Your Trust Our Pride</div>
 </footer>
 <script>
-function openWA(msg){
-  var base=['https://','https://whatsapp.com'].join('');
-  window.open(base+encodeURIComponent(msg),'_blank');
-}
+function openWA(t){var u=['https://','wa.me/919734207705?text='].join('');window.open(u+encodeURIComponent(t),'_blank');}
 const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.remove('off')}),{threshold:.1});
 document.querySelectorAll('.scr').forEach(el=>{el.classList.add('off');o.observe(el)});
 </script>
