@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Shop - Official Store</title>
+  <title>SHIBANI ELECTRICALS - Durgapur</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -16,25 +16,53 @@
       background-color: #1e293b;
       color: #ffffff;
       text-align: center;
-      padding: 30px 15px;
+      padding: 35px 15px;
     }
     header h1 {
       margin: 0;
-      font-size: 28px;
+      font-size: 30px;
+      letter-spacing: 1px;
     }
     header p {
-      margin: 8px 0 0;
-      font-size: 16px;
+      margin: 10px 0 0;
+      font-size: 15px;
       color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .header-buttons {
+      margin-top: 18px;
+    }
+    .header-buttons a {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: #ffffff;
+    }
+    .btn-call {
+      background-color: #3b82f6;
+      color: #ffffff;
     }
     .container {
       max-width: 1000px;
       margin: 30px auto;
       padding: 0 15px;
     }
+    .section-title {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 24px;
+      color: #1e293b;
+    }
     .products {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 20px;
     }
     .card {
@@ -43,20 +71,29 @@
       padding: 15px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.08);
       text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
     .card img {
       width: 100%;
-      height: 200px;
+      height: 180px;
       object-fit: cover;
       border-radius: 8px;
       background-color: #e2e8f0;
     }
     .card h3 {
-      margin: 15px 0 5px;
-      font-size: 20px;
+      margin: 15px 0 8px;
+      font-size: 19px;
+      color: #0f172a;
+    }
+    .card p {
+      font-size: 14px;
+      color: #475569;
+      margin: 0 0 12px;
     }
     .price {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: bold;
       color: #16a34a;
       margin: 8px 0;
@@ -66,21 +103,22 @@
       background-color: #25D366;
       color: #ffffff;
       text-decoration: none;
-      padding: 10px 18px;
+      padding: 10px 16px;
       border-radius: 6px;
       font-weight: bold;
-      margin-top: 10px;
+      margin-top: 8px;
     }
     .btn:hover {
       background-color: #1ebe5d;
     }
     footer {
       text-align: center;
-      padding: 20px;
+      padding: 25px 15px;
       margin-top: 40px;
       background-color: #1e293b;
       color: #cbd5e1;
       font-size: 14px;
+      line-height: 1.6;
     }
   </style>
 </head>
@@ -88,39 +126,70 @@
 
   <!-- SHOP HEADER -->
   <header>
-    <h1>YOUR SHOP NAME</h1>
-    <p>Quality Products at Best Prices | Your City, West Bengal</p>
+    <h1>SHIBANI ELECTRICALS</h1>
+    <p>Quality Electrical Goods, Lights, Switches, Wires & Fans<br>
+    GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur, Paschim Bardhaman, WB - 713212</p>
+    <div class="header-buttons">
+      <a class="btn-whatsapp" href="https://wa.me." target="_blank">Chat on WhatsApp</a>
+      <a class="btn-call" href="tel:+919734207706">Call: +91 97342 07706</a>
+    </div>
   </header>
 
   <!-- PRODUCT LIST -->
   <div class="container">
+    <h2 class="section-title">Our Products</h2>
     <div class="products">
 
       <!-- PRODUCT 1 -->
       <div class="card">
-        <img src="product1.jpg" alt="Product 1">
-        <h3>Product Name 1</h3>
-        <p>Short description of your first product.</p>
-        <div class="price">₹499</div>
-        <a class="btn" href="https://wa.me" target="_blank">Order on WhatsApp</a>
+        <div>
+          <img src="lights.jpg" alt="LED Lights & Panels">
+          <h3>LED Lights & Panels</h3>
+          <p>Energy-efficient LED bulbs, tube lights, and ceiling panels for home & commercial use.</p>
+        </div>
+        <div>
+          <div class="price">Best Wholesale & Retail Rates</div>
+          <a class="btn" href="https://wa.me." target="_blank">Enquire on WhatsApp</a>
+        </div>
       </div>
 
       <!-- PRODUCT 2 -->
       <div class="card">
-        <img src="product2.jpg" alt="Product 2">
-        <h3>Product Name 2</h3>
-        <p>Short description of your second product.</p>
-        <div class="price">₹899</div>
-        <a class="btn" href="https://wa.me" target="_blank">Order on WhatsApp</a>
+        <div>
+          <img src="wires.jpg" alt="House Wires & Cables">
+          <h3>House Wires & Cables</h3>
+          <p>ISI-marked FR/FRLS copper wires and heavy-duty armoured cables from top brands.</p>
+        </div>
+        <div>
+          <div class="price">Best Wholesale & Retail Rates</div>
+          <a class="btn" href="https://wa.me." target="_blank">Enquire on WhatsApp</a>
+        </div>
       </div>
 
       <!-- PRODUCT 3 -->
       <div class="card">
-        <img src="product3.jpg" alt="Product 3">
-        <h3>Product Name 3</h3>
-        <p>Short description of your third product.</p>
-        <div class="price">₹1,299</div>
-        <a class="btn" href="https://wa.me" target="_blank">Order on WhatsApp</a>
+        <div>
+          <img src="switches.jpg" alt="Modular Switches & MCBs">
+          <h3>Modular Switches & MCBs</h3>
+          <p>Modern modular switchboards, sockets, MCBs, and distribution boards.</p>
+        </div>
+        <div>
+          <div class="price">Best Wholesale & Retail Rates</div>
+          <a class="btn" href="https://wa.me." target="_blank">Enquire on WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- PRODUCT 4 -->
+      <div class="card">
+        <div>
+          <img src="fans.jpg" alt="Ceiling & Exhaust Fans">
+          <h3>Ceiling & Exhaust Fans</h3>
+          <p>High-speed ceiling fans, wall fans, and ventilation exhaust fans.</p>
+        </div>
+        <div>
+          <div class="price">Best Wholesale & Retail Rates</div>
+          <a class="btn" href="https://wa.me." target="_blank">Enquire on WhatsApp</a>
+        </div>
       </div>
 
     </div>
@@ -128,7 +197,9 @@
 
   <!-- FOOTER -->
   <footer>
-    <p>Contact Us: +91 98765 43210 | Address: Your Shop Street, Your City</p>
+    <strong>SHIBANI ELECTRICALS</strong><br>
+    GN-41, Bikramaditya Sarani, Bidhannagar, Durgapur, Paschim Bardhaman, West Bengal - 713212, India<br>
+    Phone / WhatsApp: +91 97342 07706
   </footer>
 
 </body>
